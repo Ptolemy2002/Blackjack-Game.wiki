@@ -2,4 +2,5 @@ The game uses the library "json-simple-1.1.1" in order to work with json. The li
 > YOUR_APPDATA_FOLDER\Ptolemy's code\Blackjack\licenses\json-simple.txt
 
 The license will be updated every time the game is started.
+
 The library is available here: https://github.com/fangyidong/json-simple/
