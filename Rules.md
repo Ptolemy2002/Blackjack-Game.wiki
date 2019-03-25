@@ -1,0 +1,1 @@
+This page contains the basic gameplay rules of Blackjack and how the interface works in the game.
