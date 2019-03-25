@@ -1,2 +1,10 @@
 This page contains the basic gameplay rules of Blackjack and how the interface works in the game. Rules are also available within the game on startup or with the "rules" command.
 
+To start the game, each player is dealt two face up cards. The dealer is dealt one face up and one face down card.
+Each player calculates the total value of their hand. Each card is with its pip value, Faces are worth 10, and an Ace is worth either 1 or 11 (you decide). Each player plays before the dealer. When a player has a turn, they can either hit, stand or surrender. If the player hits, they will draw a card. If the player stands, their turn will end. If a player surrenders, they take back half their bet and stop playing. The maximum amount of hits per turn is configurable in properties but defaults to infinity. Each player attempts to get a total as close to 21 as possible without going over 21. If a player's total goes over 21, they go "bust" and lose the game. The player's entire bet is lost.
+
+The dealer's play is automatic and is controlled by the computer. The dealer must hit until the total is over 17. If the dealer goes bust, all players win double their bet.
+
+If a player is dealt a total of 21 originally, they have a natural. If a player has a natural and the dealer does not, the player wins 1.5 times their bet. If the dealer has a natural and a player doesn't, the player loses their bet. If the dealer and a player have naturals, nothing happens.
+
+Once the dealer's total is 17 or more, the winner is determined. A player that is closer to 21 than the dealer and did not go bust will win double their bet. A player that is farther from 21 than the dealer and did not go bust will lose their bet. A player that is an equal distance from 21 as the dealer has tied the dealer, and neither gains nor loses anything.  
